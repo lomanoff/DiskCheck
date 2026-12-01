@@ -1,5 +1,9 @@
 # DiskCheck
 
+[![Download](https://img.shields.io/badge/download-site-9ec5ff?style=flat-square)](https://lomanoff.github.io/DiskCheck/)
+
+**Сайт:** [lomanoff.github.io/DiskCheck](https://lomanoff.github.io/DiskCheck/) · **Релизы:** [GitHub Releases](https://github.com/lomanoff/DiskCheck/releases/latest)
+
 **Нативный анализатор диска для macOS** — визуализация занятого места в стиле DaisyDisk: интерактивный sunburst, дерево папок, умные категории и подсказки по очистке.
 
 <p align="center">

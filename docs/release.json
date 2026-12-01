@@ -1,0 +1,17 @@
+{
+  "product": "DiskCheck",
+  "version": "1.0.0",
+  "build": 1,
+  "released": "2026-12-01",
+  "minMacOS": "14.0",
+  "architectures": [
+    "arm64",
+    "x86_64"
+  ],
+  "filename": "DiskCheck-1.0.0.dmg",
+  "sha256": "b9c1b2d8a5c07c480e548f3f0909cdae6a3bbeae6239d5519fc03e35057ce933",
+  "notarized": true,
+  "bundleId": "com.lomostudios.diskcheck",
+  "repository": "lomanoff/DiskCheck",
+  "releaseAssetName": "DiskCheck-1.0.0.dmg"
+}
