@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DiskCheck — анализ диска для macOS</title>
+    <meta
+      name="description"
+      content="Нативный анализатор диска: sunburst, категории, SMART и умная очистка. Скачать нотаризованный DMG для macOS 14+."
+    />
+    <meta name="theme-color" content="#06080c" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/main.css?v=1" />
+    <link rel="icon" href="assets/app-icon.png" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container inner">
+        <a class="brand" href="#">
+          <img src="assets/app-icon.png" width="28" height="28" alt="" />
+          DiskCheck
+        </a>
+        <nav class="nav" aria-label="Основная">
+          <a href="#features">Возможности</a>
+          <a href="#install">Установка</a>
+          <a href="#faq">FAQ</a>
+          <a class="btn btn-primary" id="btn-download-nav" href="#download">Скачать</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <p class="eyebrow">
+              <span class="dot" aria-hidden="true"></span>
+              Нотаризованная сборка · <span id="hero-version">v1.0.0</span>
+            </p>
+            <h1>Узнай, что съедает место на Mac</h1>
+            <p class="lead">
+              Визуализация в стиле DaisyDisk: интерактивный sunburst, дерево папок, умные категории
+              и безопасная очистка — нативно на SwiftUI.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" id="btn-download" href="#download">Скачать для macOS</a>
+              <a class="btn btn-ghost" href="https://github.com/lomanoff/DiskCheck" target="_blank" rel="noopener"
+                >Исходный код</a
+              >
+            </div>
+            <div class="trust-row">
+              <span>Developer ID</span>
+              <span id="notarized-badge">Нотаризация Apple</span>
+              <span>Данные на Mac</span>
+            </div>
+            <div class="error-banner" id="load-error" role="status"></div>
+          </div>
+          <div class="hero-icon" aria-hidden="true">
+            <img src="assets/app-icon.png" width="280" height="280" alt="" />
+          </div>
+        </div>
+      </section>
+
+      <section id="features">
+        <div class="container">
+          <h2 class="section-title">Возможности</h2>
+          <div class="features">
+            <article class="feature">
+              <h3>Sunburst</h3>
+              <p>Круговая диаграмма с навигацией по уровням каталогов.</p>
+            </article>
+            <article class="feature">
+              <h3>Категории</h3>
+              <p>Git, node_modules, DerivedData, кэши, логи, .nosync и др.</p>
+            </article>
+            <article class="feature">
+              <h3>Корзина</h3>
+              <p>Промежуточная корзина перед окончательным удалением.</p>
+            </article>
+            <article class="feature">
+              <h3>Диагностика</h3>
+              <p>SMART, снимки Time Machine, анализ iCloud.</p>
+            </article>
+            <article class="feature">
+              <h3>ИИ-подсказки</h3>
+              <p>Apple Intelligence, Ollama или встроенные правила.</p>
+            </article>
+            <article class="feature">
+              <h3>Menu Bar</h3>
+              <p>Быстрый доступ из строки меню macOS.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="download">
+        <div class="container">
+          <h2 class="section-title">Скачать</h2>
+          <div class="download-grid">
+            <div class="panel">
+              <span class="badge" id="notarized-label">Нотаризовано</span>
+              <dl class="dl-meta">
+                <div><dt>Версия</dt><dd id="dl-version">—</dd></div>
+                <div><dt>Сборка</dt><dd id="dl-build">—</dd></div>
+                <div><dt>Дата</dt><dd id="dl-released">—</dd></div>
+                <div><dt>Система</dt><dd id="dl-macos">—</dd></div>
+                <div><dt>Файл</dt><dd id="dl-filename">—</dd></div>
+                <div><dt>SHA-256</dt><dd id="dl-sha256">—</dd></div>
+              </dl>
+              <a class="btn btn-primary" id="btn-download-2" href="#download">Скачать DMG</a>
+              <p style="margin: 1rem 0 0; font-size: 0.85rem; color: var(--text-dim)">
+                <a id="link-release" href="https://github.com/lomanoff/DiskCheck/releases">GitHub Releases</a>
+              </p>
+            </div>
+            <div class="panel">
+              <h3 style="margin: 0 0 0.75rem; font-size: 1rem">Проверка</h3>
+              <pre class="code" id="verify-cmd">загрузка…</pre>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="install">
+        <div class="container">
+          <h2 class="section-title">Установка</h2>
+          <div class="panel">
+            <ol class="steps">
+              <li>Скачайте DMG и откройте его.</li>
+              <li>Перетащите <strong>DiskCheck.app</strong> в <strong>Программы</strong>.</li>
+              <li>Для полного скана системного диска выдайте <strong>Полный доступ к диску</strong> в настройках macOS.</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq">
+        <div class="container">
+          <h2 class="section-title">FAQ</h2>
+          <div class="panel faq">
+            <details>
+              <summary>Есть ли версия в App Store?</summary>
+              <p>Нет. Распространение — DMG с GitHub, сборка с нотаризацией для сторонней установки.</p>
+            </details>
+            <details>
+              <summary>Куда уходят данные сканирования?</summary>
+              <p>На ваш Mac. Облачной телеметрии у приложения нет.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <p>© <span id="year"></span> DiskCheck · LOMOSTUDIOS</p>
+        <p>
+          <a href="https://github.com/lomanoff/DiskCheck">GitHub</a> ·
+          <a href="SECURITY.md">Security</a>
+        </p>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+    <script src="scripts/site.js" defer></script>
+  </body>
+</html>
